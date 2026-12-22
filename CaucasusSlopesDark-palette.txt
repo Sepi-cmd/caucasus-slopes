@@ -1,0 +1,126 @@
+=====================================================================
+ CAUCASUS SLOPES DARK - base color scheme
+ Dark counterpart of Caucasus Slopes. Same photo, but at dusk:
+ deep forest shadow, storm-cloud charcoal, lit olive grass,
+ pale slate-blue distance.
+ Format per line:  name = #HEX   rgb(R,G,B)   role / notes
+=====================================================================
+
+
+---------------------------------------------------------------------
+ 1. CORE PALETTE
+---------------------------------------------------------------------
+
+ -- Night surfaces (dark greens-greys) --
+ night-900    = #1E221A   rgb(30,34,26)      text areas, inputs, lists (darkest)
+ night-800    = #262B22   rgb(38,43,34)      alternate rows
+ night-700    = #2B3026   rgb(43,48,38)      window background (MAIN)
+ night-600    = #373D31   rgb(55,61,49)      buttons
+ night-550    = #3E4437   rgb(62,68,55)      title bar buttons
+ night-500    = #4A5143   rgb(74,81,67)      frames, borders
+ night-450    = #5A6253   rgb(90,98,83)      handles, grips
+ night-inact  = #3A3F36   rgb(58,63,54)      inactive title bar
+
+ -- Greens (lit grass) --
+ olive-700    = #54623A   rgb(84,98,58)      active title bar (gradient start)
+ olive-600    = #5F6F3E   rgb(95,111,62)     selection / highlight (MAIN accent)
+ sage-400     = #8FA06A   rgb(143,160,106)   ok / success, prompt accent, badges
+ sage-300     = #A8BA84   rgb(168,186,132)   bright green
+
+ -- Blues --
+ slate-300    = #829CD2   rgb(130,156,210)   links
+ slate-200    = #9DB4E0   rgb(157,180,224)   bright blue
+ violet-300   = #A096BE   rgb(160,150,190)   visited links
+
+ -- Earth and signal colors (lightened for dark backgrounds) --
+ earth-300    = #B58A72   rgb(181,138,114)   dirt path, git branch, strings
+ brick-300    = #D9705F   rgb(217,112,95)    errors, critical
+ amber-300    = #D4B04A   rgb(212,176,74)    warnings
+ teal-300     = #6FB0AA   rgb(111,176,170)   cyan accent
+
+ -- Light text --
+ paper-50     = #F4F6EE   rgb(244,246,238)   text on olive (selection, title bar)
+ paper-100    = #E6E9DF   rgb(230,233,223)   text on dark text areas
+ paper-200    = #D9DDD0   rgb(217,221,208)   main foreground text
+ ink-muted    = #9AA08F   rgb(154,160,143)   secondary text
+ ink-faint    = #7A8070   rgb(122,128,112)   dates, hints
+ ink-inactive = #8C9284   rgb(140,146,132)   inactive title text
+
+
+---------------------------------------------------------------------
+ 2. UI ROLES
+---------------------------------------------------------------------
+
+ window background        = night-700   #2B3026
+ window text              = paper-200   #D9DDD0
+ input / list background  = night-900   #1E221A
+ input / list text        = paper-100   #E6E9DF
+ alternate row            = night-800   #262B22
+ button background        = night-600   #373D31
+ button text              = paper-200   #D9DDD0
+ selection background     = olive-600   #5F6F3E
+ selection text           = paper-50    #F4F6EE
+ link                     = slate-300   #829CD2
+ visited link             = violet-300  #A096BE
+ active title bar         = olive-700 -> night-700    (#54623A -> #2B3026)
+ active title text        = paper-50    #F4F6EE
+ inactive title bar       = night-inact -> night-700  (#3A3F36 -> #2B3026)
+ inactive title text      = ink-inactive #8C9284
+ frame / border           = night-500   #4A5143
+ ok / success             = sage-400    #8FA06A
+ warning                  = amber-300   #D4B04A
+ error / critical         = brick-300   #D9705F
+
+
+---------------------------------------------------------------------
+ 3. TERMINAL ANSI 16 (suggested, for a DARK terminal)
+---------------------------------------------------------------------
+ background   = #1E221A
+ foreground   = #D9DDD0
+ cursor       = #8FA06A
+ selection bg = #5F6F3E   selection fg = #F4F6EE
+
+ color0  black          = #2B3026      color8  bright black    = #5F6658
+ color1  red            = #D9705F      color9  bright red      = #E88A78
+ color2  green          = #8FA06A      color10 bright green    = #A8BA84
+ color3  yellow         = #D4B04A      color11 bright yellow   = #E6C463
+ color4  blue           = #829CD2      color12 bright blue     = #9DB4E0
+ color5  magenta        = #A68BB8      color13 bright magenta  = #BEA6CE
+ color6  cyan           = #6FB0AA      color14 bright cyan     = #8CC8C2
+ color7  white          = #C4C4C8      color15 bright white    = #F4F6EE
+
+
+---------------------------------------------------------------------
+ 4. 256-COLOR APPROXIMATIONS (for zsh on a dark background)
+---------------------------------------------------------------------
+ green (sage)  -> 107  (#87AF5F)
+ blue (slate)  -> 110  (#87AFD7)
+ earth         -> 137  (#AF875F)
+ brick         -> 167  (#D75F5F)
+ amber         -> 179  (#D7AF5F)
+ text          -> 252  (#D0D0D0)
+ muted         -> 245 / 246 (greys)
+ Approximate; 256-color mode has no exact match for these shades.
+
+
+---------------------------------------------------------------------
+ 5. CSS VARIABLES
+---------------------------------------------------------------------
+ :root {
+   --night-900: #1E221A;  --night-800: #262B22;  --night-700: #2B3026;
+   --night-600: #373D31;  --night-500: #4A5143;  --night-450: #5A6253;
+   --olive-700: #54623A;  --olive-600: #5F6F3E;
+   --sage-400: #8FA06A;   --sage-300: #A8BA84;
+   --slate-300: #829CD2;  --slate-200: #9DB4E0;  --violet-300: #A096BE;
+   --earth-300: #B58A72;  --brick-300: #D9705F;  --amber-300: #D4B04A;
+   --teal-300: #6FB0AA;
+   --paper-50: #F4F6EE;   --paper-100: #E6E9DF;  --paper-200: #D9DDD0;
+   --ink-muted: #9AA08F;  --ink-faint: #7A8070;
+ }
+
+
+---------------------------------------------------------------------
+ 6. FILES BUILT FROM THIS PALETTE
+---------------------------------------------------------------------
+ CaucasusSlopesDark.kcsrc          TDE color scheme (dark)
+ (light variant: CaucasusSlopes.kcsrc and CaucasusSlopes-palette.txt)

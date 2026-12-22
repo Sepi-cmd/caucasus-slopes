@@ -1,0 +1,130 @@
+=====================================================================
+ CAUCASUS SLOPES - base color scheme
+ Light scheme. Sampled from a photo: cloud-grey sky, sunlit grass
+ slopes, dark forest shadow, slate-blue distance, earth-brown path.
+ Format per line:  name = #HEX   rgb(R,G,B)   role / notes
+=====================================================================
+
+
+---------------------------------------------------------------------
+ 1. CORE PALETTE (the raw colors everything else is built from)
+---------------------------------------------------------------------
+
+ -- Cloud greys (surfaces) --
+ cloud-100    = #E6E6E8   rgb(230,230,232)   text areas, inputs, lists
+ cloud-200    = #D6D6D9   rgb(214,214,217)   alternate rows, hover
+ cloud-300    = #C4C4C8   rgb(196,196,200)   window background (MAIN)
+ cloud-400    = #B8B9BC   rgb(184,185,188)   buttons
+ cloud-450    = #B2B3B8   rgb(178,179,184)   inactive frame
+ cloud-500    = #989A9E   rgb(152,154,158)   frames, borders
+ cloud-550    = #8C8E94   rgb(140,142,148)   inactive title bar
+ cloud-600    = #82868A   rgb(130,134,138)   handles, grips
+
+ -- Greens (grass and forest) --
+ forest-900   = #2E3425   rgb(46,52,37)      active title bar, sidebars, tooltips
+ forest-800   = #24281E   rgb(36,40,30)      main foreground text
+ forest-950   = #1C2018   rgb(28,32,24)      text on light text areas (darkest ink)
+ olive-400    = #707854   rgb(112,120,84)    title bar gradient end
+ olive-600    = #54603C   rgb(84,96,60)      selection / highlight / accent (MAIN)
+ sage-400     = #8FA06A   rgb(143,160,106)   badges on dark surfaces
+ sage-100     = #D9E0C8   rgb(217,224,200)   soft text on olive
+ sage-50      = #D3DCC0   rgb(211,220,192)   outgoing chat bubble
+
+ -- Blues --
+ slate-600    = #3E4E70   rgb(62,78,112)     links
+ slate-400    = #646070   rgb(100,96,112)    visited links (violet-grey)
+
+ -- Earth and signal colors --
+ earth-500    = #966E5A   rgb(150,110,90)    dirt path, git branch, strings
+ brick-600    = #A33A2E   rgb(163,58,46)     errors, critical, unknown command
+ amber-600    = #A8892F   rgb(168,137,47)    warnings
+
+ -- Light text on dark surfaces --
+ paper-50     = #F8FAF4   rgb(248,250,244)   text on olive (selection)
+ paper-100    = #F4F6EE   rgb(244,246,238)   text on forest (title bar)
+
+ -- Muted text --
+ ink-muted    = #5F6458   rgb(95,100,88)     secondary text
+ ink-faint    = #7A7F72   rgb(122,127,114)   dates, hints
+ ink-inactive = #46484C   rgb(70,72,76)      inactive title text
+
+
+---------------------------------------------------------------------
+ 2. UI ROLES (which core color does which job)
+---------------------------------------------------------------------
+
+ window background        = cloud-300   #C4C4C8
+ window text              = forest-800  #24281E
+ input / list background  = cloud-100   #E6E6E8
+ input / list text        = forest-950  #1C2018
+ alternate row            = cloud-200   #D6D6D9
+ button background        = cloud-400   #B8B9BC
+ button text              = forest-800  #24281E
+ selection background     = olive-600   #54603C
+ selection text           = paper-50    #F8FAF4
+ link                     = slate-600   #3E4E70
+ visited link             = slate-400   #646070
+ active title bar         = forest-900 -> olive-400   (#2E3425 -> #707854)
+ active title text        = paper-100   #F4F6EE
+ inactive title bar       = cloud-550 -> cloud-450    (#8C8E94 -> #BABBC0)
+ inactive title text      = ink-inactive #46484C
+ frame / border           = cloud-500   #989A9E
+ tooltip                  = forest-900 bg, paper-100 text
+ ok / success             = olive-600   #54603C
+ warning                  = amber-600   #A8892F
+ error / critical         = brick-600   #A33A2E
+
+
+---------------------------------------------------------------------
+ 3. TERMINAL ANSI 16 (suggested, for a LIGHT terminal)
+---------------------------------------------------------------------
+ background   = #E6E6E8
+ foreground   = #1C2018
+ cursor       = #54603C
+ selection bg = #54603C   selection fg = #F8FAF4
+
+ color0  black          = #1C2018      color8  bright black    = #5F6458
+ color1  red            = #A33A2E      color9  bright red      = #C25040
+ color2  green          = #54603C      color10 bright green    = #6E7E4C
+ color3  yellow         = #A8892F      color11 bright yellow   = #C4A040
+ color4  blue           = #3E4E70      color12 bright blue     = #5A6E96
+ color5  magenta        = #6E5A78      color13 bright magenta  = #8A7494
+ color6  cyan           = #3F6E6E      color14 bright cyan     = #5A8E8E
+ color7  white          = #C4C4C8      color15 bright white    = #F8FAF4
+
+
+---------------------------------------------------------------------
+ 4. 256-COLOR APPROXIMATIONS (used in the zsh config)
+---------------------------------------------------------------------
+ forest   -> 22   (#005F00)
+ olive    -> 58   (#5F5F00)
+ slate    -> 60   (#5F5F87)
+ earth    -> 94   (#875F00)   approximate, 256-color has no exact match
+ brick    -> 124  (#AF0000)
+ muted    -> 244/245 (greys)
+
+
+---------------------------------------------------------------------
+ 5. CSS VARIABLES (paste into any web theme)
+---------------------------------------------------------------------
+ :root {
+   --cloud-100: #E6E6E8;  --cloud-200: #D6D6D9;  --cloud-300: #C4C4C8;
+   --cloud-400: #B8B9BC;  --cloud-500: #989A9E;  --cloud-600: #82868A;
+   --forest-900: #2E3425; --forest-800: #24281E; --forest-950: #1C2018;
+   --olive-400: #707854;  --olive-600: #54603C;
+   --sage-400: #8FA06A;   --sage-100: #D9E0C8;   --sage-50: #D3DCC0;
+   --slate-600: #3E4E70;  --slate-400: #646070;
+   --earth-500: #966E5A;  --brick-600: #A33A2E;  --amber-600: #A8892F;
+   --paper-50: #F8FAF4;   --paper-100: #F4F6EE;
+   --ink-muted: #5F6458;  --ink-faint: #7A7F72;
+ }
+
+
+---------------------------------------------------------------------
+ 6. EXISTING FILES BUILT FROM THIS PALETTE
+---------------------------------------------------------------------
+ CaucasusSlopes.kcsrc              TDE color scheme
+ CaucasusSlopes/theme.json         Prism Launcher theme (Fusion)
+ CaucasusSlopes9x/theme.json       Prism Launcher theme (Win9x widgets)
+ CaucasusSlopes.tdesktop-theme     Telegram Desktop theme
+ .zshrc                            zsh prompt / syntax colors (256-color)

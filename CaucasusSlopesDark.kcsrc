@@ -1,0 +1,27 @@
+[Color Scheme]
+Name=Caucasus Slopes Dark
+activeBackground=84,98,58
+activeBlend=43,48,38
+activeForeground=244,246,238
+activeTitleBtnBG=62,68,55
+alternateBackground=38,43,34
+background=43,48,38
+buttonBackground=55,61,49
+buttonForeground=217,221,208
+contrast=6
+foreground=217,221,208
+frame=74,81,67
+handle=90,98,83
+inactiveBackground=58,63,54
+inactiveBlend=43,48,38
+inactiveForeground=140,146,132
+inactiveFrame=54,60,50
+inactiveHandle=66,72,60
+inactiveTitleBtnBG=52,58,47
+linkColor=130,156,210
+selectBackground=95,111,62
+selectForeground=244,246,238
+shadeSortColumn=true
+visitedLinkColor=160,150,190
+windowBackground=30,34,26
+windowForeground=230,233,223

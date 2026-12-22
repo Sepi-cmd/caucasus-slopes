@@ -1,0 +1,27 @@
+[Color Scheme]
+Name=Caucasus Slopes
+activeBackground=46,52,37
+activeBlend=112,120,84
+activeForeground=244,246,238
+activeTitleBtnBG=184,186,180
+alternateBackground=214,214,217
+background=196,196,200
+buttonBackground=184,185,188
+buttonForeground=36,40,30
+contrast=5
+foreground=36,40,30
+frame=152,154,158
+handle=130,134,138
+inactiveBackground=140,142,148
+inactiveBlend=186,187,192
+inactiveForeground=70,72,76
+inactiveFrame=178,179,184
+inactiveHandle=164,166,170
+inactiveTitleBtnBG=176,177,182
+linkColor=62,78,112
+selectBackground=84,96,60
+selectForeground=248,250,244
+shadeSortColumn=true
+visitedLinkColor=100,96,112
+windowBackground=230,230,232
+windowForeground=28,32,24
