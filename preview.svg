@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="458" viewBox="0 0 1180 458" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect width="1180" height="458" fill="#f6f6f4"/>
+<text x="30" y="38" font-size="22" font-weight="700" fill="#24281E" font-family="system-ui, sans-serif">Caucasus Slopes — palette</text>
+<text x="30" y="66" font-size="13" font-weight="700" fill="#555" letter-spacing=".08em">LIGHT</text>
+<rect x="30" y="78" width="82" height="82" rx="10" fill="#C4C4C8" stroke="#00000022"/>
+<text x="30" y="177" font-size="10.5" font-weight="700" fill="#24281E">cloud-300</text>
+<text x="30" y="191" font-size="10" fill="#666">#C4C4C8</text>
+<text x="30" y="204" font-size="9.5" fill="#888">window</text>
+<rect x="122" y="78" width="82" height="82" rx="10" fill="#E6E6E8" stroke="#00000022"/>
+<text x="122" y="177" font-size="10.5" font-weight="700" fill="#24281E">cloud-100</text>
+<text x="122" y="191" font-size="10" fill="#666">#E6E6E8</text>
+<text x="122" y="204" font-size="9.5" fill="#888">inputs</text>
+<rect x="214" y="78" width="82" height="82" rx="10" fill="#989A9E" stroke="#00000022"/>
+<text x="214" y="177" font-size="10.5" font-weight="700" fill="#24281E">cloud-500</text>
+<text x="214" y="191" font-size="10" fill="#666">#989A9E</text>
+<text x="214" y="204" font-size="9.5" fill="#888">frames</text>
+<rect x="306" y="78" width="82" height="82" rx="10" fill="#2E3425" stroke="#00000022"/>
+<text x="306" y="177" font-size="10.5" font-weight="700" fill="#24281E">forest-900</text>
+<text x="306" y="191" font-size="10" fill="#666">#2E3425</text>
+<text x="306" y="204" font-size="9.5" fill="#888">title bar</text>
+<rect x="398" y="78" width="82" height="82" rx="10" fill="#54603C" stroke="#00000022"/>
+<text x="398" y="177" font-size="10.5" font-weight="700" fill="#24281E">olive-600</text>
+<text x="398" y="191" font-size="10" fill="#666">#54603C</text>
+<text x="398" y="204" font-size="9.5" fill="#888">accent</text>
+<rect x="490" y="78" width="82" height="82" rx="10" fill="#707854" stroke="#00000022"/>
+<text x="490" y="177" font-size="10.5" font-weight="700" fill="#24281E">olive-400</text>
+<text x="490" y="191" font-size="10" fill="#666">#707854</text>
+<text x="490" y="204" font-size="9.5" fill="#888">gradient</text>
+<rect x="582" y="78" width="82" height="82" rx="10" fill="#8FA06A" stroke="#00000022"/>
+<text x="582" y="177" font-size="10.5" font-weight="700" fill="#24281E">sage-400</text>
+<text x="582" y="191" font-size="10" fill="#666">#8FA06A</text>
+<text x="582" y="204" font-size="9.5" fill="#888">success</text>
+<rect x="674" y="78" width="82" height="82" rx="10" fill="#966E5A" stroke="#00000022"/>
+<text x="674" y="177" font-size="10.5" font-weight="700" fill="#24281E">earth-500</text>
+<text x="674" y="191" font-size="10" fill="#666">#966E5A</text>
+<text x="674" y="204" font-size="9.5" fill="#888">earth</text>
+<rect x="766" y="78" width="82" height="82" rx="10" fill="#A33A2E" stroke="#00000022"/>
+<text x="766" y="177" font-size="10.5" font-weight="700" fill="#24281E">brick-600</text>
+<text x="766" y="191" font-size="10" fill="#666">#A33A2E</text>
+<text x="766" y="204" font-size="9.5" fill="#888">error</text>
+<rect x="858" y="78" width="82" height="82" rx="10" fill="#A8892F" stroke="#00000022"/>
+<text x="858" y="177" font-size="10.5" font-weight="700" fill="#24281E">amber-600</text>
+<text x="858" y="191" font-size="10" fill="#666">#A8892F</text>
+<text x="858" y="204" font-size="9.5" fill="#888">warning</text>
+<rect x="950" y="78" width="82" height="82" rx="10" fill="#3E4E70" stroke="#00000022"/>
+<text x="950" y="177" font-size="10.5" font-weight="700" fill="#24281E">slate-600</text>
+<text x="950" y="191" font-size="10" fill="#666">#3E4E70</text>
+<text x="950" y="204" font-size="9.5" fill="#888">links</text>
+<rect x="1042" y="78" width="82" height="82" rx="10" fill="#F8FAF4" stroke="#00000022"/>
+<text x="1042" y="177" font-size="10.5" font-weight="700" fill="#24281E">paper-50</text>
+<text x="1042" y="191" font-size="10" fill="#666">#F8FAF4</text>
+<text x="1042" y="204" font-size="9.5" fill="#888">on olive</text>
+<text x="30" y="252" font-size="13" font-weight="700" fill="#555" letter-spacing=".08em">DARK</text>
+<rect x="30" y="264" width="82" height="82" rx="10" fill="#2B3026" stroke="#00000022"/>
+<text x="30" y="363" font-size="10.5" font-weight="700" fill="#24281E">night-700</text>
+<text x="30" y="377" font-size="10" fill="#666">#2B3026</text>
+<text x="30" y="390" font-size="9.5" fill="#888">window</text>
+<rect x="122" y="264" width="82" height="82" rx="10" fill="#1E221A" stroke="#00000022"/>
+<text x="122" y="363" font-size="10.5" font-weight="700" fill="#24281E">night-900</text>
+<text x="122" y="377" font-size="10" fill="#666">#1E221A</text>
+<text x="122" y="390" font-size="9.5" fill="#888">inputs</text>
+<rect x="214" y="264" width="82" height="82" rx="10" fill="#4A5143" stroke="#00000022"/>
+<text x="214" y="363" font-size="10.5" font-weight="700" fill="#24281E">night-500</text>
+<text x="214" y="377" font-size="10" fill="#666">#4A5143</text>
+<text x="214" y="390" font-size="9.5" fill="#888">frames</text>
+<rect x="306" y="264" width="82" height="82" rx="10" fill="#373D31" stroke="#00000022"/>
+<text x="306" y="363" font-size="10.5" font-weight="700" fill="#24281E">night-600</text>
+<text x="306" y="377" font-size="10" fill="#666">#373D31</text>
+<text x="306" y="390" font-size="9.5" fill="#888">buttons</text>
+<rect x="398" y="264" width="82" height="82" rx="10" fill="#54623A" stroke="#00000022"/>
+<text x="398" y="363" font-size="10.5" font-weight="700" fill="#24281E">olive-700</text>
+<text x="398" y="377" font-size="10" fill="#666">#54623A</text>
+<text x="398" y="390" font-size="9.5" fill="#888">title bar</text>
+<rect x="490" y="264" width="82" height="82" rx="10" fill="#5F6F3E" stroke="#00000022"/>
+<text x="490" y="363" font-size="10.5" font-weight="700" fill="#24281E">olive-600</text>
+<text x="490" y="377" font-size="10" fill="#666">#5F6F3E</text>
+<text x="490" y="390" font-size="9.5" fill="#888">accent</text>
+<rect x="582" y="264" width="82" height="82" rx="10" fill="#8FA06A" stroke="#00000022"/>
+<text x="582" y="363" font-size="10.5" font-weight="700" fill="#24281E">sage-400</text>
+<text x="582" y="377" font-size="10" fill="#666">#8FA06A</text>
+<text x="582" y="390" font-size="9.5" fill="#888">success</text>
+<rect x="674" y="264" width="82" height="82" rx="10" fill="#B58A72" stroke="#00000022"/>
+<text x="674" y="363" font-size="10.5" font-weight="700" fill="#24281E">earth-300</text>
+<text x="674" y="377" font-size="10" fill="#666">#B58A72</text>
+<text x="674" y="390" font-size="9.5" fill="#888">earth</text>
+<rect x="766" y="264" width="82" height="82" rx="10" fill="#D9705F" stroke="#00000022"/>
+<text x="766" y="363" font-size="10.5" font-weight="700" fill="#24281E">brick-300</text>
+<text x="766" y="377" font-size="10" fill="#666">#D9705F</text>
+<text x="766" y="390" font-size="9.5" fill="#888">error</text>
+<rect x="858" y="264" width="82" height="82" rx="10" fill="#D4B04A" stroke="#00000022"/>
+<text x="858" y="363" font-size="10.5" font-weight="700" fill="#24281E">amber-300</text>
+<text x="858" y="377" font-size="10" fill="#666">#D4B04A</text>
+<text x="858" y="390" font-size="9.5" fill="#888">warning</text>
+<rect x="950" y="264" width="82" height="82" rx="10" fill="#829CD2" stroke="#00000022"/>
+<text x="950" y="363" font-size="10.5" font-weight="700" fill="#24281E">slate-300</text>
+<text x="950" y="377" font-size="10" fill="#666">#829CD2</text>
+<text x="950" y="390" font-size="9.5" fill="#888">links</text>
+<rect x="1042" y="264" width="82" height="82" rx="10" fill="#F4F6EE" stroke="#00000022"/>
+<text x="1042" y="363" font-size="10.5" font-weight="700" fill="#24281E">paper-50</text>
+<text x="1042" y="377" font-size="10" fill="#666">#F4F6EE</text>
+<text x="1042" y="390" font-size="9.5" fill="#888">on olive</text>
+</svg>
