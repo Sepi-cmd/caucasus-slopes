@@ -11,6 +11,8 @@ Two variants are included:
 
 ## Contents
 
+**Desktop, chat and palette references**
+
 | File | What it is |
 | --- | --- |
 | `CaucasusSlopes.kcsrc` | TDE color scheme (light) |
@@ -21,9 +23,95 @@ Two variants are included:
 | `preview.svg` | Palette swatches used in this README |
 | `LICENSE` | The Unlicense (public domain) |
 
+**App themes (light and dark, in `themes/`)**
+
+| App | Files |
+| --- | --- |
+| KDE Plasma | `themes/kde/CaucasusSlopes.colors`, `themes/kde/CaucasusSlopesDark.colors` |
+| Konsole | `themes/konsole/CaucasusSlopes.colorscheme`, `themes/konsole/CaucasusSlopesDark.colorscheme` |
+| Vim / Neovim | `themes/vim/colors/caucasus-slopes.vim`, `themes/vim/colors/caucasus-slopes-dark.vim` |
+| VS Code | `themes/vscode/` (self-contained extension with both themes) |
+| micro | `themes/micro/caucasus-slopes.micro`, `themes/micro/caucasus-slopes-dark.micro` |
+
 The palette separates **core colors** (named by hue and lightness) from **UI roles** (which color does which job), so the same set of colors can be reused across desktop, terminal, chat and web themes.
 
 ## Installation
+
+### KDE Plasma
+
+Copy the `.colors` files into your KDE color schemes directory, then open **System Settings → Colors & Themes → Colors** and pick **Caucasus Slopes** or **Caucasus Slopes Dark**:
+
+```sh
+mkdir -p ~/.local/share/color-schemes
+cp themes/kde/*.colors ~/.local/share/color-schemes/
+```
+
+The schemes cover buttons, views, windows, tooltips, selections, headers and window title bars, including inactive states.
+
+### Konsole
+
+Copy the `.colorscheme` files into your Konsole directory, then select the scheme in **Settings → Edit Current Profile → Appearance → Color scheme** (restart Konsole if it is not listed yet):
+
+```sh
+mkdir -p ~/.local/share/konsole
+cp themes/konsole/*.colorscheme ~/.local/share/konsole/
+```
+
+Both schemes include the full ANSI-16 palette, with `Faint` and `Intense` variants and matching selection/foreground colors.
+
+### Vim / Neovim
+
+Copy the color scheme files and select them with `:colorscheme`:
+
+```sh
+# Vim
+mkdir -p ~/.vim/colors
+cp themes/vim/colors/*.vim ~/.vim/colors/
+
+# Neovim
+mkdir -p ~/.config/nvim/colors
+cp themes/vim/colors/*.vim ~/.config/nvim/colors/
+```
+
+```vim
+" light
+colorscheme caucasus-slopes
+" dark
+colorscheme caucasus-slopes-dark
+```
+
+Use `set termguicolors` for full 24-bit colors. Each scheme also defines 256-color `cterm` fallbacks, common UI groups, diagnostics/LSP groups and the terminal ANSI palette, so it works without extra plugins.
+
+### VS Code
+
+`themes/vscode/` is a self-contained VS Code extension (`package.json` + both theme files). Link it into your extensions directory and reload VS Code:
+
+```sh
+ln -s "$PWD/themes/vscode" ~/.vscode/extensions/caucasus-slopes-theme
+```
+
+For VS Code Insiders use `~/.vscode-insiders/extensions/` instead. Then run **Developer: Reload Window**, open **Preferences: Color Theme** (`Ctrl+K Ctrl+T`) and choose **Caucasus Slopes** or **Caucasus Slopes Dark**.
+
+The themes include workbench colors (activity bar, sidebar, tabs, status bar, terminal ANSI colors, lists, inputs, notifications, git decorations) and token colors for code, Markdown, diffs, CSS and JSON.
+
+### micro
+
+Copy the `.micro` files into micro's colorschemes directory:
+
+```sh
+mkdir -p ~/.config/micro/colorschemes
+cp themes/micro/*.micro ~/.config/micro/colorschemes/
+```
+
+Then enable one in `~/.config/micro/settings.json`:
+
+```json
+{
+  "colorscheme": "caucasus-slopes"
+}
+```
+
+Use `"caucasus-slopes-dark"` for the dark variant, or pass it for one session with `micro -colorscheme caucasus-slopes`.
 
 ### TDE (Trinity Desktop Environment)
 
@@ -42,7 +130,7 @@ cp CaucasusSlopes.kcsrc CaucasusSlopesDark.kcsrc ~/.local/share/tde/color-scheme
 
 The included Telegram theme is the light variant. The dark palette is ready to be turned into a matching Telegram theme.
 
-### Terminal / editors
+### Other terminals / editors
 
 Both palette files contain suggested ANSI-16 values, 256-color approximations and CSS `:root` variables that can be pasted into a terminal emulator, shell prompt, editor or web theme.
 

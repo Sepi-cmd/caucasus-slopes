@@ -1,0 +1,28 @@
+{
+  "name": "caucasus-slopes-theme",
+  "displayName": "Caucasus Slopes",
+  "description": "Light and dark color themes inspired by a Caucasus mountain slope: cloud grey, sunlit grass, forest shadow and slate-blue distance.",
+  "version": "1.0.0",
+  "publisher": "Sepi-cmd",
+  "license": "Unlicense",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Caucasus Slopes",
+        "uiTheme": "vs",
+        "path": "./themes/caucasus-slopes-light.json"
+      },
+      {
+        "label": "Caucasus Slopes Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/caucasus-slopes-dark.json"
+      }
+    ]
+  }
+}
