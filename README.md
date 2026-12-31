@@ -21,7 +21,7 @@ Two variants are included:
 | `CaucasusSlopesDark-palette.txt` | Full dark palette reference & CSS variables |
 | `CaucasusSlopes (3).tdesktop-theme` | Telegram Desktop theme (light, with `tiled.jpg` wallpaper) |
 | `preview.svg` | Palette swatches used in this README |
-| `LICENSE` | The Unlicense (public domain) |
+| `LICENSE` | CC0 |
 
 **App themes (light and dark, in `themes/`)**
 
