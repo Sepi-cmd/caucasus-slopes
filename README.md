@@ -373,4 +373,4 @@ Background `#1E221A`, foreground `#D9DDD0`, cursor `#8FA06A`, selection `#5F6F3E
 
 ## License
 
-Released into the public domain under the [Unlicense](LICENSE).
+Released into the public domain under the [CC0](LICENSE).
